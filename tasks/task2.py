@@ -3,7 +3,7 @@ import mujoco.viewer
 import numpy as np
 import matplotlib.pyplot as plt
 import pandas as pd
-from jacobian_solvers import get_jacobian
+from helper_functions.jacobian_solvers import get_jacobian
 
 model = mujoco.MjModel.from_xml_path("unitree_z1/scene_torque.xml")
 data = mujoco.MjData(model)

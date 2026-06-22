@@ -2,7 +2,7 @@ import numpy as np
 import mujoco
 import matplotlib.pyplot as plt
 
-from forward_kinematics import forward_kinematics
+from helper_functions.forward_kinematics import forward_kinematics
 
 model = mujoco.MjModel.from_xml_path(
     "C:\\Users\\bozda\\Desktop\\503_project\\unitree_z1\\scene_pos.xml"

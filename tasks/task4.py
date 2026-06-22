@@ -1,7 +1,7 @@
 import mujoco
 import numpy as np
-from mass_matrix import compute_mass_matrix
-from coriolis_matrix import compute_coriolis_matrix
+from helper_functions.mass_matrix import compute_mass_matrix
+from helper_functions.coriolis_matrix import compute_coriolis_matrix
 
 
 model = mujoco.MjModel.from_xml_path("unitree_z1/scene_torque.xml")

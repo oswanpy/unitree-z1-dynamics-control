@@ -6,3 +6,7 @@ build/
 devel/
 install/
 .vscode/
+docs/
+figures/
+report/
+debug.py

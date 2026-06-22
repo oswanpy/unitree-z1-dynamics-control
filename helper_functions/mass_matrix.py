@@ -1,7 +1,7 @@
 import numpy as np
-from forward_kinematics import forward_kinematics
-from quat_to_rot import quat_to_mat
-from jacobian_solvers import get_jacobian
+from helper_functions.forward_kinematics import forward_kinematics
+from helper_functions.quat_to_rot import quat_to_mat
+from helper_functions.jacobian_solvers import get_jacobian
 import mujoco
 
 def compute_mass_matrix(model, data, joint_angles):

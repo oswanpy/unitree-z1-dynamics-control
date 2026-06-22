@@ -1,6 +1,6 @@
 import numpy as np
 import mujoco
-from mass_matrix import compute_mass_matrix
+from helper_functions.mass_matrix import compute_mass_matrix
 
 def compute_coriolis_matrix(model, data, joint_positions, joint_velocities, eps=1e-6):
     """

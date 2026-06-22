@@ -1,5 +1,5 @@
 import numpy as np
-from forward_kinematics import forward_kinematics
+from helper_functions.forward_kinematics import forward_kinematics
 
 def get_jacobian(link_index, local_pos, joint_angles):
     """

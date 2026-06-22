@@ -1,7 +1,7 @@
 import mujoco
 import mujoco.viewer
 import numpy as np
-from gravity_compensation import compute_gravity_compensation
+from helper_functions.gravity_compensation import compute_gravity_compensation
 import time
 
 model = mujoco.MjModel.from_xml_path("unitree_z1/scene_torque.xml")

@@ -3,9 +3,9 @@ import mujoco.viewer
 import numpy as np
 import matplotlib.pyplot as plt
 import time
-from mass_matrix import compute_mass_matrix
-from coriolis_matrix import compute_coriolis_matrix
-from gravity_compensation import compute_gravity_compensation
+from helper_functions.mass_matrix import compute_mass_matrix
+from helper_functions.coriolis_matrix import compute_coriolis_matrix
+from helper_functions.gravity_compensation import compute_gravity_compensation
 
 model = mujoco.MjModel.from_xml_path("unitree_z1/scene_torque.xml")
 data = mujoco.MjData(model)

@@ -1,5 +1,5 @@
 import numpy as np
-from jacobian_solvers import get_jacobian
+from helper_functions.jacobian_solvers import get_jacobian
 
 def compute_gravity_compensation(model, joint_angles):
     """
